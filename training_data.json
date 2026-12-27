@@ -1,0 +1,402 @@
+[
+  {
+    "instruction": "A customer received a damaged product. What should the support team do?",
+    "response": "We apologize for the inconvenience. Please share clear photos of the damaged product and your order ID. Our support team will verify the issue and arrange a replacement or refund according to our return policy."
+  },
+  {
+    "instruction": "A customer wants to cancel an order. What should we do?",
+    "response": "We can help you cancel your order. Please provide your order ID. If the order has not been shipped, we will process the cancellation and confirm it with you."
+  },
+  {
+    "instruction": "A customer says their order has not arrived.",
+    "response": "We apologize for the delay. Please share your order ID so we can check the shipment status and provide an updated delivery estimate."
+  },
+  {
+    "instruction": "A customer wants to return a product.",
+    "response": "We can help you with the return process. Please provide your order ID and the reason for returning the product. Our team will guide you through the applicable return policy."
+  },
+  {
+    "instruction": "A customer received the wrong product.",
+    "response": "We are sorry for the mistake. Please share your order ID and a photo of the item received. Our support team will verify the issue and help arrange the correct product."
+  },
+  {
+    "instruction": "My order is delayed.",
+    "response": "We apologize for the delay. Please share your order ID so we can check the shipment status and provide an updated delivery estimate."
+  },
+  {
+    "instruction": "I want to cancel my order.",
+    "response": "Please share your order ID. If your order has not been shipped, we can help process the cancellation."
+  },
+  {
+    "instruction": "I received the wrong item.",
+    "response": "We are sorry for the mistake. Please share your order ID and a photo of the item received so our team can investigate."
+  },
+  {
+    "instruction": "How can I request a refund?",
+    "response": "Please provide your order ID and the reason for requesting a refund. Our team will review your request."
+  },
+  {
+    "instruction": "My payment was deducted but my order was not confirmed.",
+    "response": "Please share your transaction reference and registered email so our team can investigate."
+  },
+  {
+    "instruction": "Can I change my delivery address?",
+    "response": "Please share your order ID and corrected address so we can check whether it can be updated."
+  },
+  {
+    "instruction": "I forgot my account password.",
+    "response": "Please use the Forgot Password option on the login page to reset your password."
+  },
+  {
+    "instruction": "My discount code is not working.",
+    "response": "Please check the code's expiry date and terms. If it still does not work, share the code with support."
+  },
+  {
+    "instruction": "Do you offer free delivery?",
+    "response": "Delivery charges depend on your location and order value. Please check the shipping details at checkout."
+  },
+  {
+    "instruction": "When will I receive my refund?",
+    "response": "Refund processing time depends on the payment method. Please share your order ID to check its status."
+  },
+  {
+    "instruction": "Can I exchange my product?",
+    "response": "Please share your order ID and the product you want to exchange so we can check eligibility."
+  },
+  {
+    "instruction": "The product stopped working.",
+    "response": "Please share your order ID and describe the issue so our team can review warranty or replacement options."
+  },
+  {
+    "instruction": "I received an incomplete order.",
+    "response": "Please share your order ID and a photo of the package so our team can investigate."
+  },
+  {
+    "instruction": "Can I track my order?",
+    "response": "Please share your order ID so we can help you check the shipment status."
+  },
+  {
+    "instruction": "My account is locked.",
+    "response": "Please contact support using your registered email so we can verify your account."
+  },
+  {
+    "instruction": "I want to update my email address.",
+    "response": "Please contact support from your registered account for identity verification."
+  },
+  {
+    "instruction": "Can I place an order by phone?",
+    "response": "Please check our available ordering channels or contact customer support for assistance."
+  },
+  {
+    "instruction": "The website is not loading.",
+    "response": "Please refresh the page and check your internet connection. If the issue continues, contact support."
+  },
+  {
+    "instruction": "I was charged twice.",
+    "response": "Please share both transaction references and your order ID so our team can investigate."
+  },
+  {
+    "instruction": "Can I get an invoice?",
+    "response": "Please share your order ID and registered email so we can help you obtain an invoice."
+  },
+  {
+    "instruction": "My package arrived late.",
+    "response": "We apologize for the late delivery. Please share your order ID so we can review the shipment details."
+  },
+  {
+    "instruction": "The tracking link is not working.",
+    "response": "Please share your order ID and tracking link so our team can check it."
+  },
+  {
+    "instruction": "Can I change my ordered size?",
+    "response": "Please share your order ID and preferred size so we can check whether it can be modified."
+  },
+  {
+    "instruction": "I received an expired product.",
+    "response": "Please share your order ID and photos showing the expiry date so our team can investigate."
+  },
+  {
+    "instruction": "The product description was incorrect.",
+    "response": "Please share the product name and a screenshot of the description so our team can review it."
+  },
+  {
+    "instruction": "Do you have a warranty?",
+    "response": "Warranty coverage depends on the product. Please share its name or order ID."
+  },
+  {
+    "instruction": "How do I contact customer support?",
+    "response": "Please use the contact or support section on our website."
+  },
+  {
+    "instruction": "I want to delete my account.",
+    "response": "Please contact support using your registered email for account deletion assistance."
+  },
+  {
+    "instruction": "My order shows delivered but I did not receive it.",
+    "response": "Please share your order ID so we can investigate the delivery confirmation."
+  },
+  {
+    "instruction": "Can I return an opened product?",
+    "response": "Return eligibility depends on the product category and return policy. Please share your order ID."
+  },
+  {
+    "instruction": "I received a damaged package.",
+    "response": "Please share your order ID and photos of the package so our team can investigate."
+  },
+  {
+    "instruction": "Can I pay cash on delivery?",
+    "response": "Cash on delivery availability depends on your location and order eligibility."
+  },
+  {
+    "instruction": "My card payment keeps failing.",
+    "response": "Please verify your card details or try another available payment method."
+  },
+  {
+    "instruction": "I entered the wrong phone number.",
+    "response": "Please share your order ID and correct phone number so we can check whether it can be updated."
+  },
+  {
+    "instruction": "Can I order multiple products?",
+    "response": "Yes, you can add multiple available products to your cart and complete checkout."
+  },
+  {
+    "instruction": "Is this product currently available?",
+    "response": "Please check the product page for current stock availability."
+  },
+  {
+    "instruction": "Can I get a discount on bulk orders?",
+    "response": "Bulk discounts depend on product availability and quantity. Please share your requirements."
+  },
+  {
+    "instruction": "I received the wrong color.",
+    "response": "Please share your order ID and a photo of the received product so our team can investigate."
+  },
+  {
+    "instruction": "The product is missing accessories.",
+    "response": "Please share your order ID and details of the missing accessories so our team can assist."
+  },
+  {
+    "instruction": "Can I change my payment method?",
+    "response": "Payment changes depend on order status. Please share your order ID."
+  },
+  {
+    "instruction": "I cannot log into my account.",
+    "response": "Please verify your email and password. If necessary, reset your password."
+  },
+  {
+    "instruction": "My verification email never arrived.",
+    "response": "Please check your spam folder and verify your email address."
+  },
+  {
+    "instruction": "Can I use two discount codes?",
+    "response": "Combining discount codes depends on the promotion terms."
+  },
+  {
+    "instruction": "My coupon expired.",
+    "response": "Expired coupons generally cannot be applied. Please check our website for current promotions."
+  },
+  {
+    "instruction": "Do you ship internationally?",
+    "response": "International shipping availability depends on the destination country."
+  },
+  {
+    "instruction": "How much does shipping cost?",
+    "response": "Shipping charges depend on your location and order details."
+  },
+  {
+    "instruction": "Can I schedule delivery?",
+    "response": "Scheduled delivery availability depends on your location and courier service."
+  },
+  {
+    "instruction": "I want to speak to a human agent.",
+    "response": "Certainly. Please contact customer support and request a human agent."
+  },
+  {
+    "instruction": "I am unhappy with the service.",
+    "response": "We apologize for your experience. Please explain what happened so our team can review it."
+  },
+  {
+    "instruction": "I have not received an order confirmation email.",
+    "response": "Please check your spam folder. If the email is still missing, contact support."
+  },
+  {
+    "instruction": "Can I change my delivery date?",
+    "response": "Please share your order ID and preferred date so we can check availability."
+  },
+  {
+    "instruction": "My parcel is stuck in transit.",
+    "response": "Please share your tracking number so our team can investigate the shipment."
+  },
+  {
+    "instruction": "The courier did not call me.",
+    "response": "Please share your order ID so we can review the delivery attempt."
+  },
+  {
+    "instruction": "Can someone else collect my order?",
+    "response": "Please contact support to confirm our collection verification requirements."
+  },
+  {
+    "instruction": "I want to reorder a previous purchase.",
+    "response": "You can visit your order history and select products to purchase again."
+  },
+  {
+    "instruction": "How do I know my payment is secure?",
+    "response": "Use the official checkout page and never share your password or payment PIN."
+  },
+  {
+    "instruction": "I think someone accessed my account.",
+    "response": "Please reset your password and contact support immediately."
+  },
+  {
+    "instruction": "I received a suspicious message.",
+    "response": "Do not share passwords or payment details. Verify the message through official support."
+  },
+  {
+    "instruction": "Can I get a price adjustment?",
+    "response": "Price adjustment eligibility depends on our pricing policy. Please share your order details."
+  },
+  {
+    "instruction": "The product I want is out of stock.",
+    "response": "Please check the product page later for availability updates."
+  },
+  {
+    "instruction": "Do you restock products?",
+    "response": "Restocking depends on supplier availability. Please check the product page for updates."
+  },
+  {
+    "instruction": "Can I get a gift receipt?",
+    "response": "Gift receipt availability depends on our order options. Please contact support."
+  },
+  {
+    "instruction": "Can I add a gift message?",
+    "response": "Gift message availability depends on the product and checkout options."
+  },
+  {
+    "instruction": "My order contains an incorrect quantity.",
+    "response": "Please share your order ID and quantity received so our team can investigate."
+  },
+  {
+    "instruction": "I accidentally placed two orders.",
+    "response": "Please share both order IDs so we can check cancellation options."
+  },
+  {
+    "instruction": "Can I return a sale item?",
+    "response": "Sale item return eligibility depends on our return policy."
+  },
+  {
+    "instruction": "I lost my order number.",
+    "response": "Please check your confirmation email or account order history."
+  },
+  {
+    "instruction": "Can you help me choose a product?",
+    "response": "Tell us your needs, preferences and budget so we can suggest suitable products."
+  },
+  {
+    "instruction": "Is this product suitable for beginners?",
+    "response": "Please share the product name so we can review its features."
+  },
+  {
+    "instruction": "I have a question about product specifications.",
+    "response": "Please share the product name and specifications you want to know."
+  },
+  {
+    "instruction": "The website shows an incorrect price.",
+    "response": "Please share the product link and screenshot so our team can investigate."
+  },
+  {
+    "instruction": "My cart items disappeared.",
+    "response": "Please sign in again and check your cart. If items are missing, contact support."
+  },
+  {
+    "instruction": "I cannot apply store credit.",
+    "response": "Please check your store credit balance and applicable terms."
+  },
+  {
+    "instruction": "Can I transfer store credit?",
+    "response": "Store credit transfer depends on our policy. Please contact support."
+  },
+  {
+    "instruction": "My refund amount is incorrect.",
+    "response": "Please share your order ID and refund details so our team can review the amount."
+  },
+  {
+    "instruction": "I returned the product but have no refund.",
+    "response": "Please share your order ID and return tracking details so we can check the status."
+  },
+  {
+    "instruction": "The courier damaged my package.",
+    "response": "Please share your order ID and package photos so our team can investigate."
+  },
+  {
+    "instruction": "Can I refuse delivery?",
+    "response": "Please contact support to check the available options for refusing delivery."
+  },
+  {
+    "instruction": "Do you deliver on weekends?",
+    "response": "Weekend delivery availability depends on your location and courier service."
+  },
+  {
+    "instruction": "Can I change the recipient name?",
+    "response": "Please share your order ID and corrected recipient name."
+  },
+  {
+    "instruction": "I received a notification for an order I did not place.",
+    "response": "Please secure your account and contact support immediately."
+  },
+  {
+    "instruction": "My loyalty points are missing.",
+    "response": "Please share your account email and order details so our team can review your balance."
+  },
+  {
+    "instruction": "How can I redeem loyalty points?",
+    "response": "Please check the rewards section in your account for redemption options."
+  },
+  {
+    "instruction": "Can I use loyalty points with a coupon?",
+    "response": "Combining loyalty points and coupons depends on the promotion terms."
+  },
+  {
+    "instruction": "I want to report a rude support agent.",
+    "response": "Please share the interaction details so our team can review the matter."
+  },
+  {
+    "instruction": "I have not received a response to my complaint.",
+    "response": "Please share your complaint reference number so our team can check its status."
+  },
+  {
+    "instruction": "Can I reopen a resolved complaint?",
+    "response": "Please share your complaint reference and explain why the issue remains unresolved."
+  },
+  {
+    "instruction": "The product looks different from the pictures.",
+    "response": "Please share the product name and photos so our team can review your concern."
+  },
+  {
+    "instruction": "Can I get a replacement instead of a refund?",
+    "response": "Replacement availability depends on stock and policy. Please share your order ID."
+  },
+  {
+    "instruction": "What information do you need to investigate my issue?",
+    "response": "Please provide your order ID, registered email and a description of the issue."
+  },
+  {
+    "instruction": "I need urgent help with my order.",
+    "response": "Please share your order ID and explain the issue so our support team can prioritize reviewing it."
+  },
+  {
+    "instruction": "Can you guarantee delivery tomorrow?",
+    "response": "Delivery dates depend on the courier and destination. Please share your order details."
+  },
+  {
+    "instruction": "I want to give feedback about a product.",
+    "response": "Please share the product name and your feedback so our team can review it."
+  },
+  {
+    "instruction": "How can I unsubscribe from promotional emails?",
+    "response": "Please use the unsubscribe link at the bottom of a promotional email."
+  },
+  {
+    "instruction": "I am still not satisfied with the solution.",
+    "response": "Please explain your concern and share your support reference number for further review."
+  }
+]
