@@ -13,7 +13,7 @@ st.set_page_config(
 BASE_MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 
 # Adapter will be downloaded from your public Hugging Face model repository.
-ADAPTER_REPO = "YOUR_HUGGINGFACE_USERNAME/YOUR_MODEL_REPO"
+ADAPTER_REPO = "ar3sha-ai/fine-tuned-llm-on-custom-data"
 
 SYSTEM_PROMPT = """
 You are a professional e-commerce customer support assistant.
