@@ -23,38 +23,66 @@ Never ask for passwords or OTPs.
 """
 
 st.markdown("""
+
 <style>
 .stApp {
     background: #f5f7fb;
+    color: #1f2937;
 }
+
 .block-container {
     max-width: 1050px;
     padding-top: 2rem;
 }
-.hero {
-    background: linear-gradient(120deg,#101d40,#2456a6);
-    padding: 30px;
-    border-radius: 18px;
-    color: white;
-    margin-bottom: 22px;
-}
-.hero h1 {
-    color: white;
-    margin-bottom: 5px;
-}
-.hero p {
-    color: #dbeafe;
-}
+
+/* Chat message cards */
 [data-testid="stChatMessage"] {
-    background: white;
-    border: 1px solid #e6eaf2;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0;
     border-radius: 14px;
-    padding: 12px;
+    padding: 14px;
+    color: #1f2937 !important;
 }
-div[data-testid="stChatInput"] {
+
+/* Force readable chat text */
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] div,
+[data-testid="stChatMessage"] span,
+[data-testid="stChatMessage"] li {
+    color: #1f2937 !important;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] textarea {
+    color: #1f2937 !important;
+    background: #ffffff !important;
+    -webkit-text-fill-color: #1f2937 !important;
+}
+
+[data-testid="stChatInput"] {
     border-radius: 14px;
+}
+
+/* Headings and normal text */
+.stMarkdown, .stMarkdown p {
+    color: #1f2937;
+}
+
+/* Example prompt buttons */
+.stButton button {
+    background: #172554;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.stButton button:hover {
+    background: #2563eb;
+    color: #ffffff;
 }
 </style>
+
 """, unsafe_allow_html=True)
 
 @st.cache_resource
